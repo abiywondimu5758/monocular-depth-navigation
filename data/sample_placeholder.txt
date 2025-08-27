@@ -1,0 +1,31 @@
+SAMPLE DATA DIRECTORY
+
+Add your sample images and videos here for testing the depth estimation system.
+
+SUPPORTED FORMATS:
+- Images: .jpg, .jpeg, .png, .bmp
+- Videos: .mp4, .avi, .mov, .mkv
+
+RECOMMENDED DATA SOURCES:
+1. NYU Depth Dataset (indoor scenes with depth ground truth)
+2. Record your own indoor scenes with phone camera
+3. Download sample indoor images from various online sources
+
+SAMPLE SCENARIOS TO TEST:
+- Indoor corridors and hallways
+- Rooms with furniture and obstacles
+- Staircases and elevators
+- Outdoor urban environments
+- Close-up object detection
+
+FILE NAMING CONVENTION:
+- Use descriptive names: "corridor_001.jpg", "room_with_chair.mp4"
+- Include scene type in filename for easy identification
+- Keep filenames without spaces (use underscores)
+
+MINIMUM REQUIREMENTS:
+- At least 3-5 sample images for basic testing
+- 1-2 short videos (10-30 seconds) for sequence analysis
+- Mix of different scenarios (open spaces, obstacles, etc.)
+
+The system will automatically detect and process all supported files in this directory.
